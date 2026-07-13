@@ -1,0 +1,18 @@
+# أسرار — لا تُرفع أبدًا
+.env
+serviceAccountKey.json
+*.json.key
+
+# البيئة المعزولة
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# أوزان النموذج (كبيرة — تُوزَّع عبر Releases)
+app/models/*.pt
+
+# مخرجات مؤقتة
+/tmp/
+*.log
+.DS_Store
